@@ -11,11 +11,24 @@ const css = `
   header { display: flex; gap: 1.5rem; padding: .75rem 1.25rem; border-bottom: 1px solid var(--line); }
   header .marker { margin-left: auto; color: var(--mute); }
   main { padding: 1.25rem; max-width: 60rem; }
+  .table-scroll { overflow-x: auto; }
   table { border-collapse: collapse; width: 100%; }
   th, td { text-align: left; padding: .35rem .75rem .35rem 0; border-bottom: 1px solid var(--line); }
   th { color: var(--mute); font-weight: normal; }
+  .digest-table { min-width: 58rem; }
+  .digest-summary { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; margin: 0 0 1rem; }
+  .digest-summary div { display: flex; gap: .5rem; }
+  .digest-summary dt { color: var(--mute); }
+  .digest-summary dd { margin: 0; }
+  .digest-error { white-space: normal; min-width: 12rem; }
   .warn { color: var(--warn); }
   .mute { color: var(--mute); }
+  @media (max-width: 40rem) {
+    header { flex-wrap: wrap; gap: .25rem 1rem; padding: .75rem; }
+    header .marker { flex-basis: 100%; margin-left: 0; }
+    main { padding: .75rem; }
+    .digest-table { font-size: .875rem; }
+  }
 `;
 
 export function Layout(props: { title: string; lane: Lane; children: Child }) {
@@ -25,6 +38,7 @@ export function Layout(props: { title: string; lane: Lane; children: Child }) {
       <html lang="en">
         <head>
           <meta charset="utf-8" />
+          <meta name="viewport" content="width=device-width, initial-scale=1" />
           <title>rig · {props.title}</title>
           <style>{raw(css)}</style>
         </head>
