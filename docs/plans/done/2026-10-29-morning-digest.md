@@ -1,6 +1,6 @@
 ---
 plan: morning-digest
-status: ready
+status: done
 owner: rook
 opened: 2026-10-29
 ---
@@ -77,3 +77,13 @@ page again with `LANE_MARKER` unset (the banner reads "no marker set") and uploa
 link. Move this plan to `docs/plans/done/` with its issue list.
 
 Done when: the preview link no longer shows the lane marker.
+
+## Issues
+
+- [Run log reader](https://github.com/Karol-Pawlowski-Allegro/megadev-s01e04/issues/1)
+- [Digest page](https://github.com/Karol-Pawlowski-Allegro/megadev-s01e04/issues/2)
+- [Digest JSON](https://github.com/Karol-Pawlowski-Allegro/megadev-s01e04/issues/3)
+- [Board links](https://github.com/Karol-Pawlowski-Allegro/megadev-s01e04/issues/4)
+- [Route tests](https://github.com/Karol-Pawlowski-Allegro/megadev-s01e04/issues/5)
+- [Public preview](https://github.com/Karol-Pawlowski-Allegro/megadev-s01e04/issues/6)
+- [Preview cleanup](https://github.com/Karol-Pawlowski-Allegro/megadev-s01e04/issues/7)
